@@ -30,7 +30,7 @@ export default function RecruiterView({ projects }: RecruiterViewProps) {
                 </h1>
                 <div className="max-w-3xl space-y-4">
                     <p className="text-xl md:text-2xl leading-relaxed text-gray-300">
-                        A passionate Full Stack Developer building scalable, cinematic web experiences and much more.
+                        Designing scalable software and AI-driven systems that solve complex real-world problems.
                     </p>
                     <div className="flex gap-4 pt-4">
                         <a href="https://github.com/idhanth17" target="_blank" className="flex items-center gap-2 hover:text-white transition-colors"><Github /> GitHub</a>
@@ -47,7 +47,7 @@ export default function RecruiterView({ projects }: RecruiterViewProps) {
                     <div className="bg-zinc-900/50 p-6 rounded border border-zinc-800 hover:border-zinc-600 transition-colors">
                         <h3 className="text-xl font-bold text-white">PSG College of Technology</h3>
                         <p className="text-gray-400">MSc Software Systems • 2023 - 2028</p>
-                        <p className="mt-2 text-sm text-gray-500">CGPA: 8.1</p>
+                        <p className="mt-2 text-sm text-gray-500">CGPA: 8.08</p>
                     </div>
                     <div className="bg-zinc-900/50 p-6 rounded border border-zinc-800 hover:border-zinc-600 transition-colors">
                         <h3 className="text-xl font-bold text-white">Arsha Vidya Mandir</h3>
